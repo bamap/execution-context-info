@@ -39,12 +39,12 @@ open class RequestInfoService(
         return getJwtTokenOrNull()
     }
 
-    open fun getCurrentUsername(): String {
+    open fun getUsername(): String {
         return getJwtClaimsOrNull()?.username ?: "anonymous"
     }
 
     override fun getInfo(): RequestInfo {
-        return RequestInfo(getId(), getUri(), getMethod(), getCurrentUsername())
+        return RequestInfo(getId(), getUri(), getMethod(), getUsername())
     }
 
     protected fun getJwtClaimsOrNull(): JwtClaims? {

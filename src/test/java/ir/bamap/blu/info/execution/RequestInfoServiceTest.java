@@ -36,9 +36,9 @@ public class RequestInfoServiceTest {
     }
 
     @Test
-    void testGetCurrentUsernameOrNull() {
+    void testGetUsernameOrNull() {
         log.info("Testing RequestInfoService.getUsername method ...");
-        assertEquals("Incorrect username", "service-account-prepaid", service.getCurrentUsername());
+        assertEquals("Incorrect username", "service-account-prepaid", service.getUsername());
     }
 
     @Test
