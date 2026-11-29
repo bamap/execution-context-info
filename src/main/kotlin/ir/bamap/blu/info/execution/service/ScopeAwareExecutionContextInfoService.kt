@@ -5,7 +5,7 @@ import org.springframework.beans.factory.ObjectProvider
 import org.springframework.web.context.request.RequestContextHolder
 
 open class ScopeAwareExecutionContextInfoService(
-    private val requestServiceProvider: ObjectProvider<ExecutionContextInfoService>,
+    private val requestServiceProvider: ObjectProvider<RequestInfoService>,
     private val scheduleRequestService: ScheduleInfoService = ScheduleInfoService(),
 ) : ExecutionContextInfoService {
 
